@@ -95,6 +95,54 @@
       "tiktok": {
         "title": "How to Win at Brass Birmingham: 6 Moves"
       }
+    },
+    {
+      "id": "2026-12-15-marvel-villains-reel",
+      "at": "2026-12-15T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/marvel-villains-heavy-games.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/marvel-villains-heavy-games-cover.jpg",
+      "caption": "If Marvel villains were heavy board games 🎲 (lightest to heaviest)\n\n🐍 Loki: The Old King's Crown\n🧲 Magneto: Brass Birmingham\n⏳ Kang: Anachrony\n🤖 Ultron: Kanban EV\n🪐 Galactus: Gaia Project\n🟣 Thanos: Voidfall\n👑 Doctor Doom: Feudum: Big Box\n\nWhich game would YOU give Doctor Doom? Tell me in the comments 👇\n\nAvengers: Doomsday drops Dec 18. So does ZeeChar Con, my heavy board game con (Dec 18–20). Free entry, sign up at zeechar.com/con/2026-12\n\n#heavyboardgames #boardgames #avengersdoomsday #doctordoom #marvel #boardgamesofinstagram #zeechargames",
+      "youtube": {
+        "title": "If Marvel Villains Were Heavy Board Games #shorts",
+        "description": "If Marvel villains were heavy board games 🎲 (lightest to heaviest)\n\n🐍 Loki: The Old King's Crown\n🧲 Magneto: Brass Birmingham\n⏳ Kang: Anachrony\n🤖 Ultron: Kanban EV\n🪐 Galactus: Gaia Project\n🟣 Thanos: Voidfall\n👑 Doctor Doom: Feudum: Big Box\n\nWhich game would YOU give Doctor Doom? Tell me in the comments 👇\n\nAvengers: Doomsday drops Dec 18. So does ZeeChar Con, my heavy board game con (Dec 18–20). Free entry, sign up at zeechar.com/con/2026-12\n\n#heavyboardgames #boardgames #avengersdoomsday #doctordoom #marvel #boardgamesofinstagram #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "marvel villains",
+          "avengers doomsday",
+          "doctor doom",
+          "heavy board games",
+          "board games",
+          "strategy games",
+          "twilight imperium",
+          "gaia project",
+          "feudum",
+          "voidfall"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-marvel-villains-tiktok",
+      "at": "2026-12-15T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/marvel-villains-tiktok.mp4"
+      ],
+      "caption": "If Marvel villains were heavy board games 🎲 Loki, Magneto, Kang, Ultron, Galactus, Thanos and Doctor Doom, each matched to a strategy board game, lightest to heaviest. Which game would YOU give Doctor Doom? 👇\n#boardgametok #avengersdoomsday #heavyboardgames #boardgames #strategygames",
+      "tiktok": {
+        "title": "If Marvel Villains Were Heavy Board Games"
+      }
     }
   ]
 }
