@@ -188,6 +188,50 @@
       "tiktok": {
         "title": "Doomsday at our table: Andromeda's Edge"
       }
+    },
+    {
+      "id": "2026-12-18-zeechar-con-kickoff-reel",
+      "at": "2026-12-18T08:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/zeechar-con-dec-kickoff.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/zeechar-con-dec-kickoff-cover.jpg",
+      "caption": "Everyone's seeing Avengers: Doomsday this weekend. We're living it. 🎲\n11 players assemble for ZeeChar Con: 15 heavy games, 3 days, 2 tables, 1 survivor.\nFriday: Queen Alice, Nucleum, World Order.\nSaturday: John Company, Andromeda's Edge, Dominant Species, Scholars of the South Tigris, Indonesia, Shackleton Base.\nSunday: Eclipse, Galactic Cruise, Speakeasy, Dune: Imperium – Uprising, Hegemony, Great Western Trail: New Zealand.\nWhich one would you sit down for first? Results all weekend 👇\n#boardgames #heavyboardgames #boardgamecon #avengersdoomsday #zeechargames",
+      "youtube": {
+        "title": "Everyone's Seeing Avengers: Doomsday This Weekend. We're Living It. #shorts",
+        "description": "Everyone's seeing Avengers: Doomsday this weekend. We're living it. 🎲\n11 players assemble for ZeeChar Con: 15 heavy games, 3 days, 2 tables, 1 survivor.\nFriday: Queen Alice, Nucleum, World Order.\nSaturday: John Company, Andromeda's Edge, Dominant Species, Scholars of the South Tigris, Indonesia, Shackleton Base.\nSunday: Eclipse, Galactic Cruise, Speakeasy, Dune: Imperium – Uprising, Hegemony, Great Western Trail: New Zealand.\nWhich one would you sit down for first? Results all weekend 👇\n#boardgames #heavyboardgames #boardgamecon #avengersdoomsday #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "board game con",
+          "heavy board games",
+          "board games",
+          "avengers doomsday",
+          "zeechar con",
+          "strategy games"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-18-zeechar-con-kickoff-tiktok",
+      "at": "2026-12-18T08:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/zeechar-con-dec-kickoff-tiktok.mp4"
+      ],
+      "caption": "Everyone's seeing Avengers: Doomsday this weekend. We're living it 🎲 11 players, 15 heavy board games, 3 days, 1 survivor. Which game would you play first? #boardgametok #boardgames #heavyboardgames #avengersdoomsday #boardgamecon",
+      "tiktok": {
+        "title": "Everyone's seeing Avengers: Doomsday this weekend. We're living it."
+      }
     }
   ]
 }
