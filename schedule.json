@@ -232,6 +232,50 @@
       "tiktok": {
         "title": "Everyone's seeing Avengers: Doomsday this weekend. We're living it."
       }
+    },
+    {
+      "id": "2026-12-21-zeechar-con-day1-ranked-reel",
+      "at": "2026-12-21T07:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/zeechar-con-day1-ranked.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/zeechar-con-day1-ranked-cover.jpg",
+      "caption": "ZeeChar Con Day 1: 3 heavy games, 2 tables, ranked by my rating 🎲\nNo. 3 World Order — Me 9.0 · BGG 8.1\nNo. 2 Queen Alice — Me 9.2 · BGG 8.2\nNo. 1 Nucleum — Me 9.3 · BGG 8.1 @boardanddice\nWhich one is your No. 1? Day 2 coming up 👇\n#boardgames #heavyboardgames #boardgamecon #nucleum #zeechargames",
+      "youtube": {
+        "title": "ZeeChar Con Day 1: 3 Heavy Games Ranked by My Rating #shorts",
+        "description": "ZeeChar Con Day 1: 3 heavy games, 2 tables, ranked by my rating 🎲\nNo. 3 World Order — Me 9.0 · BGG 8.1\nNo. 2 Queen Alice — Me 9.2 · BGG 8.2\nNo. 1 Nucleum — Me 9.3 · BGG 8.1 @boardanddice\nWhich one is your No. 1? Day 2 coming up 👇\n#boardgames #heavyboardgames #boardgamecon #nucleum #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "board game con",
+          "heavy board games",
+          "nucleum",
+          "queen alice",
+          "world order",
+          "board games ranked"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-21-zeechar-con-day1-ranked-tiktok",
+      "at": "2026-12-21T07:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/zeechar-con-day1-ranked-tiktok.mp4"
+      ],
+      "caption": "3 heavy board games from ZeeChar Con Day 1, ranked by my rating: World Order, Queen Alice, Nucleum. Which one is your No. 1? #boardgametok #nucleum #heavyboardgames #boardgames #strategygames",
+      "tiktok": {
+        "title": "ZeeChar Con Day 1: 3 Heavy Games Ranked by My Rating"
+      }
     }
   ]
 }
