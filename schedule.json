@@ -365,6 +365,51 @@
       "tiktok": {
         "title": "Orloj: Prague's clock in 3 hours"
       }
+    },
+    {
+      "id": "2026-12-24-dominant-species-reel",
+      "at": "2026-12-24T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/dominant-species.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/dominant-species-cover.jpg",
+      "caption": "Winter is coming… and in Dominant Species, it's a literal glacier 🧊\n\n6 animals. 1 planet. 6 players, 3.5 hrs with the teach.\n\n🐸 Amphibians won 110–109. My Insects 🦗 lost by ONE point.\n⭐ My verdict: 9/10 · My weight 3.8 (BGG 4.04)\n✅ Best for: area control with brutal, swingy fights\n⚠️ Watch out: the glacier and extinction can wipe you out. Clicks after 2 plays\n\nWhich animal do you always pick? 👇\n\n#dominantspecies #heavyboardgames #boardgames #gmtgames #boardgamesofinstagram #zeechargames",
+      "youtube": {
+        "title": "Winter Is Coming: Dominant Species, Won by 1 Point #shorts",
+        "description": "Winter is coming… and in Dominant Species, it's a literal glacier 🧊\n\n6 animals. 1 planet. 6 players, 3.5 hrs with the teach.\n\n🐸 Amphibians won 110–109. My Insects 🦗 lost by ONE point.\n⭐ My verdict: 9/10 · My weight 3.8 (BGG 4.04)\n✅ Best for: area control with brutal, swingy fights\n⚠️ Watch out: the glacier and extinction can wipe you out. Clicks after 2 plays\n\nWhich animal do you always pick? 👇\n\n#dominantspecies #heavyboardgames #boardgames #gmtgames #boardgamesofinstagram #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "dominant species",
+          "gmt games",
+          "heavy board games",
+          "board games",
+          "area control",
+          "ice age board game",
+          "winter is coming"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-24-dominant-species-tiktok",
+      "at": "2026-12-24T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/dominant-species-tiktok.mp4"
+      ],
+      "caption": "Winter is coming… literally, it's a glacier 🧊 Dominant Species, 6 players, Amphibians won by ONE point. Which animal do you always pick? 👇 #boardgametok #dominantspecies #heavyboardgames #gmtgames #boardgames",
+      "tiktok": {
+        "title": "Winter is coming: Dominant Species"
+      }
     }
   ]
 }
