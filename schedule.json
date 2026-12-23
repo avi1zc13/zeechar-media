@@ -320,6 +320,51 @@
       "tiktok": {
         "title": "ZeeChar Con Day 2: 6 Heavy Games Ranked by My Rating"
       }
+    },
+    {
+      "id": "2026-12-23-orloj-reel",
+      "at": "2026-12-23T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/orloj.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/orloj-cover.jpg",
+      "caption": "Prague's clock has ticked since 1410. We built our own in 3 hours 🕰️\n\nOrloj: The Prague Astronomical Clock, 3 players, 3 hrs with the teach.\n\n🏆 Won by 4 points (137–133)\n⭐ My verdict: 8.5/10 · My weight 3.5 (BGG 3.66)\n✅ Best for: rondel + worker placement fans who love a tight timing puzzle\n⚠️ Watch out: huge setup, lots of icons. Clicks after 1 play\n\nWhat do you build first: apostles, gears or windows? 👇\n\n#orloj #heavyboardgames #boardgames #workerplacement #boardgamesofinstagram #zeechargames",
+      "youtube": {
+        "title": "Orloj: We Built Prague's Astronomical Clock in 3 Hours #shorts",
+        "description": "Prague's clock has ticked since 1410. We built our own in 3 hours 🕰️\n\nOrloj: The Prague Astronomical Clock, 3 players, 3 hrs with the teach.\n\n🏆 Won by 4 points (137–133)\n⭐ My verdict: 8.5/10 · My weight 3.5 (BGG 3.66)\n✅ Best for: rondel + worker placement fans who love a tight timing puzzle\n⚠️ Watch out: huge setup, lots of icons. Clicks after 1 play\n\nWhat do you build first: apostles, gears or windows? 👇\n\n#orloj #heavyboardgames #boardgames #workerplacement #boardgamesofinstagram #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "orloj",
+          "orloj board game",
+          "prague astronomical clock",
+          "heavy board games",
+          "board games",
+          "worker placement",
+          "devir"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-23-orloj-tiktok",
+      "at": "2026-12-23T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/orloj-tiktok.mp4"
+      ],
+      "caption": "Prague's clock has ticked since 1410. We built our own in 3 hours 🕰️ Orloj, won by 4 (137–133). Apostles, gears or windows first? 👇 #boardgametok #orloj #heavyboardgames #workerplacement #boardgames",
+      "tiktok": {
+        "title": "Orloj: Prague's clock in 3 hours"
+      }
     }
   ]
 }
