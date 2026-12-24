@@ -410,6 +410,50 @@
       "tiktok": {
         "title": "Winter is coming: Dominant Species"
       }
+    },
+    {
+      "id": "2026-12-26-shackleton-base-reel",
+      "at": "2026-12-26T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/shackleton-base.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/shackleton-base-cover.jpg",
+      "caption": "Humans are going back to the Moon 🚀 Houston, we have a winner.\n\nShackleton Base (with the expansion): 3 players, 2.5 hrs with the teach.\n\n🏆 Won by 31 points (131–100–88)\n⭐ My verdict: 9.8/10 · My weight 4.1 with the expansion (BGG 3.94)\n✅ Best for: area majority, worker placement and racing for shared corporations\n⚠️ Watch out: lots of iconography and 10 corporations. Clicks after 2–3 plays\n\nWhich is your favorite corporation? 👇\n\n#shackletonbase #heavyboardgames #boardgames #workerplacement #boardgamesofinstagram #zeechargames",
+      "youtube": {
+        "title": "Shackleton Base: Houston, We Have a Winner #shorts",
+        "description": "Humans are going back to the Moon 🚀 Houston, we have a winner.\n\nShackleton Base (with the expansion): 3 players, 2.5 hrs with the teach.\n\n🏆 Won by 31 points (131–100–88)\n⭐ My verdict: 9.8/10 · My weight 4.1 with the expansion (BGG 3.94)\n✅ Best for: area majority, worker placement and racing for shared corporations\n⚠️ Watch out: lots of iconography and 10 corporations. Clicks after 2–3 plays\n\nWhich is your favorite corporation? 👇\n\n#shackletonbase #heavyboardgames #boardgames #workerplacement #boardgamesofinstagram #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "shackleton base",
+          "shackleton base a journey to the moon",
+          "heavy board games",
+          "board games",
+          "worker placement",
+          "moon board game"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-shackleton-base-tiktok",
+      "at": "2026-12-26T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/shackleton-base-tiktok.mp4"
+      ],
+      "caption": "Humans are going back to the Moon 🚀 Shackleton Base, 3 players, won by 31. My verdict 9.8/10. Which is your favorite corporation? 👇 #boardgametok #shackletonbase #heavyboardgames #workerplacement #boardgames",
+      "tiktok": {
+        "title": "Shackleton Base: Houston, we have a winner"
+      }
     }
   ]
 }
