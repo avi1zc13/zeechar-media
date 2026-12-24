@@ -454,6 +454,50 @@
       "tiktok": {
         "title": "Shackleton Base: Houston, we have a winner"
       }
+    },
+    {
+      "id": "2026-12-27-queen-alice-reel",
+      "at": "2026-12-27T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/queen-alice.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/queen-alice-cover.jpg",
+      "caption": "We fell down the rabbit hole 🐇 Checkmate, Your Majesty.\n\nQueen Alice: 4 players, 2 Queens racing to be crowned, 3 hrs with the teach.\n\n🏆 Won by 34 points (180–146–144–142)\n⭐ My verdict: 9.2/10 · My weight 3.9 (BGG 3.85)\n✅ Best for: deck building and puzzly interlocking mini games with a chess-move engine\n⚠️ Watch out: lots of interlocking mini games to track. Clicks after 2 plays\n\nWhich board do you rush first: Hearts, Diamonds, Spades or Clubs? 👇\n\n#queenalice #heavyboardgames #boardgames #deckbuilding #boardgamesofinstagram #zeechargames",
+      "youtube": {
+        "title": "Queen Alice: Checkmate, Your Majesty #shorts",
+        "description": "We fell down the rabbit hole 🐇 Checkmate, Your Majesty.\n\nQueen Alice: 4 players, 2 Queens racing to be crowned, 3 hrs with the teach.\n\n🏆 Won by 34 points (180–146–144–142)\n⭐ My verdict: 9.2/10 · My weight 3.9 (BGG 3.85)\n✅ Best for: deck building and puzzly interlocking mini games with a chess-move engine\n⚠️ Watch out: lots of interlocking mini games to track. Clicks after 2 plays\n\nWhich board do you rush first: Hearts, Diamonds, Spades or Clubs? 👇\n\n#queenalice #heavyboardgames #boardgames #deckbuilding #boardgamesofinstagram #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "queen alice",
+          "queen alice board game",
+          "heavy board games",
+          "board games",
+          "deck building",
+          "alice in wonderland board game"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-queen-alice-tiktok",
+      "at": "2026-12-27T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/tiktok/queen-alice-tiktok.mp4"
+      ],
+      "caption": "We fell down the rabbit hole 🐇 Queen Alice, 4 players, won by 34. My verdict 9.2/10. Hearts, Diamonds, Spades or Clubs first? 👇 #boardgametok #queenalice #heavyboardgames #deckbuilding #boardgames",
+      "tiktok": {
+        "title": "Queen Alice: Checkmate, Your Majesty"
+      }
     }
   ]
 }
