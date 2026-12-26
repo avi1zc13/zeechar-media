@@ -498,6 +498,62 @@
       "tiktok": {
         "title": "Queen Alice: Checkmate, Your Majesty"
       }
+    },
+    {
+      "id": "2026-12-26-barrage-playthrough-reel",
+      "at": "2026-12-26T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "instagram"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/barrage-playthrough.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/barrage-playthrough-cover.jpg",
+      "caption": "How you usually watch Barrage: squinting at one tiny table 🔍\nWe put every board on screen at once.\n44-minute playthrough or the full uncut game, both on YouTube. Links in bio.\nWhich game should get this next? 👇\n#barrage #heavyboardgames #boardgames #playthrough #zeechargames"
+    },
+    {
+      "id": "2026-12-26-barrage-playthrough-fb-yt",
+      "at": "2026-12-26T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "facebook",
+        "youtube"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/barrage-playthrough.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/barrage-playthrough-cover.jpg",
+      "caption": "How you usually watch Barrage: squinting at one tiny table 🔍\nWe put every board on screen at once.\n44-minute playthrough or the full uncut game, both on YouTube.\n44 minutes: https://youtu.be/v4WG-fZp8do\nFull uncut game: https://youtu.be/RGOHRekF09M\nWhich game should get this next? 👇\n#barrage #heavyboardgames #boardgames #playthrough #zeechargames",
+      "youtube": {
+        "title": "How You Usually Watch Barrage vs. This #shorts",
+        "description": "How you usually watch Barrage: squinting at one tiny table 🔍\nWe put every board on screen at once.\n44-minute playthrough or the full uncut game, both on YouTube.\n44 minutes: https://youtu.be/v4WG-fZp8do\nFull uncut game: https://youtu.be/RGOHRekF09M\nWhich game should get this next? 👇\n#barrage #heavyboardgames #boardgames #playthrough #zeechargames",
+        "categoryId": "20",
+        "privacy": "public",
+        "tags": [
+          "barrage",
+          "barrage board game",
+          "barrage playthrough",
+          "heavy board games",
+          "board games",
+          "board game playthrough"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-26-barrage-playthrough-tiktok",
+      "at": "2026-12-26T09:00:00-08:00",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "media": [
+        "https://raw.githubusercontent.com/avi1zc13/zeechar-media/main/reels/barrage-playthrough.mp4"
+      ],
+      "caption": "Barrage board game playthrough with every board on screen at once. 44 minutes or the full uncut game: search ZeeChar Games on YouTube. #boardgametok #barrage #heavyboardgames #boardgames #playthrough",
+      "tiktok": {
+        "title": "Barrage: every board on screen at once"
+      }
     }
   ]
 }
